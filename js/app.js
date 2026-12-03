@@ -70,7 +70,6 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- Cabecera y pie ---------- */
-const WING = '<svg viewBox="0 0 48 48" fill="none"><g fill="#d9b483"><path d="M4 30c8-2 18-8 30-22-3 12-10 20-18 24 7-1 14-6 20-14-2 11-10 19-20 21-5 1-9-2-12-9z"/><path d="M8 36c6 0 14-2 24-9-4 8-12 14-20 14-3 0-4-2-4-5z" opacity=".75"/></g></svg>';
 
 function renderChrome() {
   const page = '/' + (location.pathname.split('/').pop().replace('.html', '') || 'index');
@@ -78,7 +77,7 @@ function renderChrome() {
   $('#site-header').innerHTML = `
   <div class="topbar"><div class="wrap"><span>Envíos a todo el Perú</span><span>Compra segura</span><span>Envío gratis desde S/ 150</span></div></div>
   <header class="site"><div class="wrap">
-    <a href="index.html" class="logo" aria-label="KISHI TEC inicio">${WING}<b>KISHI TEC</b></a>
+    <a href="index.html" class="logo" aria-label="KISHI TEC inicio"><b>KISHI TEC</b></a>
     <nav class="main" id="nav">
       <a href="index.html" class="${act('/index')}">Inicio</a>
       <a href="tienda.html" class="${act('/tienda', '/producto')}">Tienda</a>
@@ -97,7 +96,7 @@ function renderChrome() {
   $('#site-footer').innerHTML = `
   <footer class="site"><div class="wrap">
     <div class="foot">
-      <div><a href="index.html" class="logo">${WING}<b>KISHI TEC</b></a><p class="lema">Eleva tu día.</p>
+      <div><a href="index.html" class="logo"><b>KISHI TEC</b></a><p class="lema">Eleva tu día.</p>
         <div class="social">
           <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8" fill="currentColor"/></svg></a>
           <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.2 5 4.5"/></svg></a>
