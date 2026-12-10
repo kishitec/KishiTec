@@ -176,7 +176,7 @@ const PRODUCTS = [
    "id": 13,
    "name": "xD de Xd",
    "category": "Accesorios",
-   "price": "el amor de ella",
+   "price": 1000,
    "stock": 5,
    "image": "img/xD.png",
    "badge": "",
