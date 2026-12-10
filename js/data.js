@@ -171,5 +171,17 @@ const PRODUCTS = [
     "reviews": 16,
     "featured": 0,
     "description": "HDMI 4K, 3 puertos USB-A, lector SD y carga pass-through de 100 W."
-  }
+  },
+   "id": 13,
+   "name": "xD de Xd",
+   "category": "Accesorios",
+   "price": 0,
+   "stock": 5,
+   "image": "img/b3.jpg",
+   "badge": "",
+   "rating": 5,
+   "reviews": 0,
+   "reatured": 0,
+   "description": "Es un producto muy xD."
+]
 ];
