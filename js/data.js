@@ -177,7 +177,7 @@ const PRODUCTS = [
    "category": "Accesorios",
    "price": 0,
    "stock": 5,
-   "image": "img/b3.jpg",
+   "image": "img/xD.png",
    "badge": "",
    "rating": 5,
    "reviews": 0,
