@@ -6,9 +6,9 @@
 const CONFIG = {
   nombre: 'KISHI TEC',
   eslogan: 'Eleva tu día',
-  whatsapp: '51999999999',      // ← pon tu número con código de país, sin + ni espacios (ej. 51987654321)
-  yape: '999 999 999',          // ← tu número de Yape
-  plin: '999 999 999',          // ← tu número de Plin
+  whatsapp: '51900865945',      // ← pon tu número con código de país, sin + ni espacios (ej. 51987654321)
+  yape: '900 865 945',          // ← tu número de Yape
+  plin: '900 865 945',          // ← tu número de Plin
   titular: 'KISHI TEC',         // ← nombre que aparece al pagar
   envioGratisDesde: 150,
   costoEnvio: 12
