@@ -174,15 +174,15 @@ const PRODUCTS = [
   },
   {
    "id": 13,
-   "name": "xD de Xd",
+   "name": "Glass Pad",
    "category": "Accesorios",
-   "price": 1000,
+   "price": 70,
    "stock": 5,
-   "image": "img/xD.png",
+   "image": "img/glass.png",
    "badge": "",
    "rating": 5,
    "reviews": 0,
    "reatured": 0,
-   "description": "Es un producto muy xD."
+   "description": "Es un producto muy ."
   }
 ];
